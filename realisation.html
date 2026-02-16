@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="./asset/css/styles.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <!-- NAVBAR -->
+<header>
+  <nav class="navbar">
+    <div class="logo">Nom de l’Artiste</div>
+    <ul class="nav-links">
+      <li><a href="./index.html">Accueil</a></li>      
+      <li><a href="./Infos.html">À propos</a></li>
+      <li><a href="./realisation.html">Réalisations</a></li>
+      <li><a href="./contact.html">Contact</a></li>
+    </ul>
+    <div class="burger" id="burger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+</header>
+    
+<!-- RÉALISATIONS -->
+<section id="realisations" class="galerie">
+  <h2>Réalisations</h2>
+
+  <div class="oeuvre">
+    <img src="./asset/images/hamsteracrylique.png" class="grand" onclick="openModal('./asset/images/hamsteracrylique.png','Œuvre 1 – Acrylique sur toile')">
+    <div class="petits">
+      <img src="./asset/images/hamsteracrylique.png">
+      <img src="./asset/images/hamsteracrylique.png">
+    </div>
+  </div>
+  <div class="oeuvre">
+    <img src="./asset/images/hamsterfusin.png" class="grand" onclick="openModal('./asset/images/hamsterfusin.png','Œuvre 1 – Acrylique sur toile')">
+    <div class="petits">
+      <img src="./asset/images/hamsterfusin.png">
+      <img src="./asset/images/hamsterfusin.png">
+    </div>
+  </div>
+    <div class="oeuvre">
+    <img src="./asset/images/hmastercrayons.png" class="grand" onclick="openModal('./asset/images/hmastercrayons.png','Œuvre 1 – Acrylique sur toile')">
+    <div class="petits">
+      <img src="./asset/images/hmastercrayons.png">
+      <img src="./asset/images/hmastercrayons.png">
+    </div>
+  </div>
+    <div class="oeuvre">
+    <img src="./asset/images/Marqueurhamster.png" class="grand" onclick="openModal('/asset/images/Marqueurhamster.png','Œuvre 1 – Acrylique sur toile')">
+    <div class="petits">
+      <img src="./asset/images/Marqueurhamster.png">
+      <img src="./asset/images/Marqueurhamster.png">
+    </div>
+  </div>
+    <div class="oeuvre">
+    <img src="./asset/images/hamsteracrylique.png" class="grand" onclick="openModal('./asset/images/hamsteracrylique.png','Œuvre 1 – Acrylique sur toile')">
+    <div class="petits">
+      <img src="./asset/images/hamsteracrylique.png">
+      <img src="./asset/images/hamsteracrylique.png">
+    </div>
+  </div>
+    <div class="oeuvre">
+    <img src="./asset/images/hamsterfusin.png" class="grand" onclick="openModal('./asset/images/hamsterfusin.png','Œuvre 1 – Acrylique sur toile')">
+    <div class="petits">
+      <img src="./asset/images/hamsterfusin.png">
+      <img src="./asset/images/hamsterfusin.png">
+    </div>
+  </div>
+     <div class="oeuvre">
+    <img src="./asset/images/hmastercrayons.png" class="grand" onclick="openModal('./asset/images/hmastercrayons.png','Œuvre 1 – Acrylique sur toile')">
+    <div class="petits">
+      <img src="./asset/images/hmastercrayons.png">
+      <img src="./asset/images/hmastercrayons.png">
+    </div>
+  </div>
+      <div class="oeuvre">
+    <img src="./asset/images/Marqueurhamster.png" class="grand" onclick="openModal('./asset/images/Marqueurhamster.png','Œuvre 1 – Acrylique sur toile')">
+    <div class="petits">
+      <img src="./asset/images/Marqueurhamster.png">
+      <img src="./asset/images/Marqueurhamster.png">
+    </div>
+  </div>
+</section>
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <span class="close" onclick="closeModal()">✖</span>
+  <div class="modal-content">
+    <img id="modal-img">
+    <p id="modal-text"></p>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 – Nom de l’Artiste</p>
+</footer>
+  <script src="./asset/javascripts/scripts.js"></script>
+</body>
+</html>
